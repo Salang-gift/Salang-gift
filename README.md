@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Business Analytics graduate specialising in **Data Science and Quantitative Analysis**. I turn data into clear, evidence-based insights, from designing relational databases and building predictive models to creating dashboards that non-technical people can actually use.
+I'm a Business Analytics graduate specialising in **Data Science and Quantitative Analyst**. I turn data into clear, evidence-based insights, from designing relational databases and building predictive models to creating dashboards that non-technical people can actually use.
 
 I'm looking for a **graduate programme or junior data science role** where I can apply my analytical skills to real business challenges. I'm open to any industry, with project experience in **banking and financial analytics**.
 
