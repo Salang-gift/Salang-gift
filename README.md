@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Salang Gift 👋</h1>
 
-<h3 align="center">BSc Business Analytics (Data Science) Graduate | Aspiring Data Scientist</h3>
+<h3 align="center">BSc Business Analytics (Data Science) Graduate | Aspiring Data Science and Quantitative Analyst</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20Graduate%20Programmes%20%26%20Junior%20Data%20Science%20Roles-brightgreen?style=for-the-badge" alt="Open to work"/>
@@ -18,7 +18,7 @@
 
 I'm a Business Analytics graduate specialising in **Data Science and Quantitative Analysis**. I turn data into clear, evidence-based insights, from designing relational databases and building predictive models to creating dashboards that non-technical people can actually use.
 
-I'm looking for a **graduate programme or junior data analyst role**, particularly in **banking and financial services**, where I can apply my analytical skills to real business challenges.
+I'm looking for a **graduate programme or junior Data Science and Quantitative Analyst role**, particularly in **banking and financial services**, where I can apply my analytical skills to real business challenges.
 
 - 🔭 Currently sharpening my skills in predictive modelling and business intelligence
 - 💡 Curious, driven, and committed to taking ownership of my work
