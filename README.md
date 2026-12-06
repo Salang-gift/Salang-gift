@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Salang Gift 👋</h1>
 
-<h3 align="center">BSc Business Analytics (Data Science) Graduate | Aspiring Data Analyst</h3>
+<h3 align="center">BSc Business Analytics (Data Science) Graduate | Aspiring Data Scientist</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20Graduate%20Programmes%20%26%20Junior%20Data%20Analyst%20Roles-brightgreen?style=for-the-badge" alt="Open to work"/>
